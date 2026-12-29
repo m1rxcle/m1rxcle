@@ -23,6 +23,8 @@
 
 Стать сильным Fullstack-разработчиком, участвовать в создании качественных продуктов, решать интересные технические задачи и постоянно профессионально расти.
 
+[m1rxcle.dev](https://m1rxcle.vercel.app/)
+
 📫 **Связаться со мной:** [noonebesideu@gmail.com](mailto:noonebesideu@gmail.com)
 
 💬 **Telegram:** [@noonebesideu](https://t.me/noonebesideu)
